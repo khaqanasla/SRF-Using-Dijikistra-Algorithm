@@ -1,0 +1,5 @@
+{
+  "name": "Dijkstra's Algorithm Visualizer",
+  "description": "An interactive web application to visualize Dijkstra's shortest path algorithm on a graph. Select start and end nodes, see the algorithm in action, and find the most efficient route with total path and cost.",
+  "requestFramePermissions": []
+}
